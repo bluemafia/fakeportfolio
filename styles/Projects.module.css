@@ -1,0 +1,14 @@
+.projects {
+  padding: 40px;
+}
+
+.projects h1 {
+  margin-bottom: 25px;
+  color: #6a5acd;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 25px;
+}
